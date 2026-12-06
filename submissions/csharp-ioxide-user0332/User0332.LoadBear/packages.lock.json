@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "GenHTTP.Core.Ioxide": {
+        "type": "Direct",
+        "requested": "[11.3.0, 11.3.0]",
+        "resolved": "11.3.0",
+        "contentHash": "NDaKAPCFQCsK4KxguvCDQioBkJ5hNUoDbBeSlnJ7DqsOrVbd7WnYePIWsFS5HsXM70BsnW62a27kycIrrMXX/A==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Engine.Ioxide": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0",
+          "GenHTTP.Modules.Layouting": "11.3.0",
+          "GenHTTP.Modules.Practices": "11.3.0"
+        }
+      },
+      "Microsoft.Data.Sqlite.Core": {
+        "type": "Direct",
+        "requested": "[10.0.0, 10.0.0]",
+        "resolved": "10.0.0",
+        "contentHash": "wPKG/Ym6tSMCo06UOZXzVfeFGzawnOZrTba/R3PfK+RhNuNELZ9I7nFns4WGTtv2kKlrlmmErgJ+kgTXHaNdHg==",
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.11"
+        }
+      },
+      "SpanJson": {
+        "type": "Direct",
+        "requested": "[4.2.1, 4.2.1]",
+        "resolved": "4.2.1",
+        "contentHash": "pVkYp3EjjTo6/ZMCdm2sjMEYWSIyy2SI1KQKck0Q1N37BEvCd7p16WOCFujL28sLS0HOCTRN+1xVdZNjABfOaA=="
+      },
+      "SQLitePCLRaw.provider.sqlite3": {
+        "type": "Direct",
+        "requested": "[2.1.11, 2.1.11]",
+        "resolved": "2.1.11",
+        "contentHash": "tsTSoMsBaFXdL3EOU8TsUQ+hrGTKhFREQ9kcrutL6Ex8+hlJLlxYHHatMGrbiy9ToboiQB/yHz0lHnFcVrvJBA==",
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.11"
+        }
+      },
+      "Cottle": {
+        "type": "Transitive",
+        "resolved": "2.1.0",
+        "contentHash": "d49r02/objSu6g6QuKLZtnh2CJOWv2cq6h1v3A5mr3/8MsNST6BYhnDT6Xzum+LMx8fEbU1chF0XYNY4Bgi+7Q=="
+      },
+      "GenHTTP.Api": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "0FB2fzUf3HAhs/j3co2M151ZRGBRAE+AmvhGyhwmqwHeMHJEZiSibHQo6R+HYAdVaENIOFfiqfNnrzyceYX+yQ==",
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.14"
+        }
+      },
+      "GenHTTP.Api.Ioxide": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "1AYa+GDfoWhch4czf6eLuMq14yGJsIXw9kRkJIfBU+86fnkeYV3QA0VgDp/xsOhnF6ndKEwWX/vxRxfvq1kWAw==",
+        "dependencies": {
+          "ioxide": "0.15.251"
+        }
+      },
+      "GenHTTP.Engine.Ioxide": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "v2Ir0O7PF/dKmd/NjKl1LieBMiUOsgX9b6a76YzILtGvt+jz1Dee1rbXJ28cX22/s/MvxtgJMndd8XlEKEHGQw==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Api.Ioxide": "11.3.0",
+          "GenHTTP.Engine.Shared": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0",
+          "Glyph11": "0.4.0",
+          "ioxide": "0.15.251",
+          "ioxide.http2": "0.15.251",
+          "ioxide.nghttp3": "0.15.251",
+          "ioxide.ngtcp2": "0.15.251"
+        }
+      },
+      "GenHTTP.Engine.Shared": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "6xQP0c3U4B7nFfrO+pB/wTQ39vJOKXp4IwUYtP0kwqCtozYGAhsDuJOKCbVgXI5IB7H7oqjXE0W8zoRMG+/OsQ==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.ErrorHandling": "11.3.0",
+          "Glyph11": "0.4.0",
+          "Microsoft.Extensions.Logging.Console": "10.0.14"
+        }
+      },
+      "GenHTTP.Modules.ClientCaching": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "vfDAXhSW2Ya3CExUb5P48zsCqEfEB/Aucdbr8zuppCIAw6gvswI0rXljpDOqvQXdy/P5U5jgQt3sDvGz/qlU9Q==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Compression": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "LoSwq7AXsdiAY6lPk9znfweJDWFw+DjCvHKxm10Y0TAwbGDhaPyMFaecu1J3W94sFYNLahZopF2JkuBgPTQKdQ==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Conversion": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "v3zcG6XPYYCngC/u6CvXmW6heTKBfe1pyOboxMA0kCIXUCzup/hA+6k+oJWCmFFP4176ZGdLNbTe51PQ0AOwow==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0",
+          "YamlDotNet": "18.1.0"
+        }
+      },
+      "GenHTTP.Modules.ErrorHandling": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "aD0248ApdarPIheCVGUf6h7sVnvX7G5tdtBTz3/XOSgusrcfFARKXQdrZz1cQd5euZH0UDFkqZNbuDCXL6796g==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.Conversion": "11.3.0",
+          "GenHTTP.Modules.Pages": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.IO": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "qlIZ+thNGXuFBvKy6e4wc1h14v/Ge2fUzdQRw2Czrr52Udwe6MwmCRyRiJtZq+Sspv5xJTX4xZtMotwYfD9Nxg==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Layouting": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "iGgKmvkZZaBoUgzzDjXCPasfDOdbjP7D4N3Rv5Plu5GYeBzPtflaWxnBs2WK3aVW6fOXVsp7mB8PCyY5bnpBMA==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.Redirects": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Pages": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "lqwp4gMR4yov4qZWpcwi+vWB/YVyZAlPpjvyeBjDZjaLmRnYncJIQvXc7kyztREZKNhLRw2PT+P5Udks7ns6HA==",
+        "dependencies": {
+          "Cottle": "2.1.0",
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Practices": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "Kw9iBwIorkXqvjwXS7I9T04zaVRfl7MZNecnOIEqEAQATFzX7bppqYyvs1hhpOV9EnGHLVZATtiI+Ix65Q7oNg==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.ClientCaching": "11.3.0",
+          "GenHTTP.Modules.Compression": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0",
+          "GenHTTP.Modules.Security": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Redirects": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "vbd8ee/9E5gtG+UIiGZ+QS2e3QSvM7X5rjauKWZfR4LXnAc2SetwxZ+EOoJR1uLtd3q5EQni6R7OI0TktZua/A==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0"
+        }
+      },
+      "GenHTTP.Modules.Security": {
+        "type": "Transitive",
+        "resolved": "11.3.0",
+        "contentHash": "0newBC17tjN3ftizN010/zrRGOuNExs1SZIQabTSEY0ADN58Q7ofQgg5hSeyVAEvxGzGxlj2gAgwJFuLandGRg==",
+        "dependencies": {
+          "GenHTTP.Api": "11.3.0",
+          "GenHTTP.Modules.IO": "11.3.0",
+          "GenHTTP.Modules.Redirects": "11.3.0"
+        }
+      },
+      "Glyph11": {
+        "type": "Transitive",
+        "resolved": "0.4.0",
+        "contentHash": "hNHTZ3uf1An+nwI+ByD/B7FTyFY4j78842SQni+6KtPKN4YDCbEcMl6IjR2pWBUHmwu/dvBYXRmAnfeKO2wvjQ=="
+      },
+      "ioxide": {
+        "type": "Transitive",
+        "resolved": "0.15.251",
+        "contentHash": "SJIJbnvAfWOQdHnopOJwkAhLJ2KnhkFP+TsMnGoneh8AW10ZsOkaKIll1FJ8sRZxHmFs1tq3nGEJ9VYsLfoVUQ=="
+      },
+      "ioxide.http2": {
+        "type": "Transitive",
+        "resolved": "0.15.251",
+        "contentHash": "XAbyr1b4LgFOmOoGuObmazFn5A7ETZ8rW2x3OdeDPK3l3aMfzF/6iXCZLKSeXRfJUkZh3zR6ymIDVHxOmnRknw==",
+        "dependencies": {
+          "ioxide": "0.15.251"
+        }
+      },
+      "ioxide.nghttp3": {
+        "type": "Transitive",
+        "resolved": "0.15.251",
+        "contentHash": "SjW4CG1Ff+YO5KqMAe/e0C30oeGpPsAayuTlxLtXxzl23fnUQusmxWP58DT6NJFJmpyfbaB0Gi0ymWbgtupC6A==",
+        "dependencies": {
+          "ioxide": "0.15.251"
+        }
+      },
+      "ioxide.ngtcp2": {
+        "type": "Transitive",
+        "resolved": "0.15.251",
+        "contentHash": "2nDkOz2kr2/US0LOhtofR8ypsmPulL/Ek+Ca+5dEjNi/T32iThH6A4KXbWAV5VXZbM8EhhT5EgcRdPtH+2vOtQ==",
+        "dependencies": {
+          "ioxide": "0.15.251"
+        }
+      },
+      "Microsoft.Extensions.Configuration": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "UcnvaEaMvRckDDhyqY1OZkFwBqpZArkHFKB6dWaQWT9XTuNttNNX8Cqsb/Sic2LfJxsMLJUXnYrxY3iX5LN9pQ==",
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Primitives": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "4YdfvaoWn3tB1xQQHGrhRTFWJ8fGOqxThxduynSZy9ZFTiSaUi3vX4EK/kj8h2HQMwTlks9MWV1fv2WRBv5/1w==",
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "brDb5kgle2iY2lWHgeV/KOqnBEpVnlMFigGJ/WW7KP9Nj6C/t53f/h5boYyVXB0bEhgpL+ctbewDJMI+zAMj1w==",
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "10.0.14",
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "2LzcuVjemeXR+WdY9wGIr8iGb7fYsDAit+IScxXX2XJnX0b++mWcE/WO6fEGIqhdMfSQM2ZS5JGMHYZix7YXZg==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "QtpQzuSZVyTPCuHW058yCs9Nj0394uUkNyFHS813nOmK9UgUdBdaprJ5PPsBgsQIpxADTsTkbaMMonykem6qdw=="
+      },
+      "Microsoft.Extensions.Logging": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "O2fXL6JmtkFwkigxS8fPTQpLXxGDjgZco5D+h88s++Cl0bDCs023PVkpNoifciJ+f30I82jnp8tpwF0wCLdFtA==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.14",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Options": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "SwcbEBtkECq3D2oywvHkm46fyrX9Dd2JPWphDnHUc2+cUWR1Mdo41atAjh/9iZjgQxuvbKfZKXqostT/LZfefA==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Logging.Configuration": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "CfFSNbVSXSl8UTH453c0HoY5owcpaY1PMh1xsB+3NWcEq6WUSPHRotydbnMJtmw7Kybp6cTba8e+/uaJI52ANw==",
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "10.0.14",
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Configuration.Binder": "10.0.14",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Logging": "10.0.14",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Options": "10.0.14",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Logging.Console": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "8Qx57p3sUAajSZHLQf8eihZqMtSIeI4fZ1JVpL4fvg4QqSbbgJkN0X0owX1cVJJRW2Xw4uqtVv9F7LgdXOBQHQ==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Logging": "10.0.14",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Logging.Configuration": "10.0.14",
+          "Microsoft.Extensions.Options": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Options": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "EeN/33S418m9oWEaZY4N5T+BNxtOqNTIFoFbIgBKwylh4OJPKIWFAzbIhpTdNbwUs26MhkmbLCAbdY+YCJ1dIQ==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Primitives": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "4wcIU0rE04ejEfCwHTftu9O8fgH6CRYCe+tseRapikUBn1Kic3QdO7ku22SwFyLrzdWGYPUZMEgv57ZYuuc5gA==",
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Configuration.Binder": "10.0.14",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.14",
+          "Microsoft.Extensions.Options": "10.0.14",
+          "Microsoft.Extensions.Primitives": "10.0.14"
+        }
+      },
+      "Microsoft.Extensions.Primitives": {
+        "type": "Transitive",
+        "resolved": "10.0.14",
+        "contentHash": "1bbZqqCJTPba3inTADExbp/9PsGVyvGOX3zr6tFr7ySCgVkX9Lpw7BV0TizktNItd3SsbUu1sQfSAYm1GZMoNw=="
+      },
+      "SQLitePCLRaw.core": {
+        "type": "Transitive",
+        "resolved": "2.1.11",
+        "contentHash": "PK0GLFkfhZzLQeR3PJf71FmhtHox+U3vcY6ZtswoMjrefkB9k6ErNJEnwXqc5KgXDSjige2XXrezqS39gkpQKA=="
+      },
+      "YamlDotNet": {
+        "type": "Transitive",
+        "resolved": "18.1.0",
+        "contentHash": "5K+9KFg2TdTl7VXv88Qzi/0lqK6JFoNP3lRuImPYGRV7K/QYklDyTrj4+A+KAki1JsQi6qKY+hDyY7d6WRqjrw=="
+      }
+    }
+  }
+}
