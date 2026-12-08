@@ -3,7 +3,7 @@ set -euo pipefail
 
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -y
-apt-get install -y --no-install-recommends ca-certificates curl libsqlite3-0
+apt-get install -y --no-install-recommends ca-certificates curl libsqlite3-0 libsqlite3-dev
 
 DOTNET_VERSION="10.0.404"
 DOTNET_DIR="/usr/local/share/dotnet"
